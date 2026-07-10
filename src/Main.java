@@ -7,11 +7,11 @@ public class Main {
     public static void main(String[] args) {
         short pin = 0;
         boolean authentic = false;
-        byte numeberOfAttempts = 3;
+        byte numberOfAttempts = 3;
         byte successfulTransactions = 0;
         double balance = 2500.75;
         Scanner scanner = new Scanner(System.in);
-        while (numeberOfAttempts > 0) {
+        while (numberOfAttempts > 0) {
             System.out.println("Enter your pin: ");
             pin = scanner.nextShort();
             if (pin == 1234) {
@@ -19,8 +19,8 @@ public class Main {
                 authentic = true;
                 break;
             } else {
-                numeberOfAttempts--;
-                System.out.println("Incorrect pin. You have " + numeberOfAttempts + " attempts left.");
+                numberOfAttempts--;
+                System.out.println("Incorrect pin. You have " + numberOfAttempts + " attempts left.");
             }
         }
         if (!authentic) {
